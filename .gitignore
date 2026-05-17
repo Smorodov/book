@@ -1,0 +1,45 @@
+# clatexmath runtime generated files
+macro.txt
+rp.txt
+symbols.txt
+
+# meson
+_build/
+
+#ignore obj
+obj/
+
+#ignore bin
+bin/
+*.cbp
+*.depend
+*.layout
+/CppCheckResults.xml
+.DS_Store
+docs/
+doxyfile
+build/
+DPL_tools/
+
+src/doc
+src/Doxyfile
+.vscode/
+prebuilt-scripts/
+.idea
+cmake-build-*
+.vs
+init.cmd
+deployer.exe
+dpl_creator.exe
+dplcreator.cfg
+patch.dpl
+run_patch.cmd
+
+
+create.cmd
+create.log
+dplcreator.cfg
+git_push.cmd
+init.cmd
+patch.dpl
+run_patch.cmd

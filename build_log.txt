@@ -1,0 +1,19 @@
+Build started at 17.05.2026  9:46:27,89 
+-- ========================================
+-- Проект настроен для статической компиляции под MinGW64
+-- Исполняемый файл: interactive_book.exe
+-- Количество исходных файлов: main.cpp;src/console_utils.cpp;src/utf8_utils.cpp;src/story_types.cpp;src/content_source.cpp;src/content_creator.cpp;src/game_manager.cpp
+-- Директория сборки: E:/projects/book/build
+-- ========================================
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: E:/projects/book/build
+[ 11%] Ð¡Ð¾Ð·Ð´Ð°Ð½Ð¸Ðµ Ð´Ð¸Ñ€ÐµÐºÑ‚Ð¾Ñ€Ð¸Ð¸ Ð´Ð»Ñ Ñ€ÐµÐ·ÑƒÐ»ÑŒÑ‚Ð°Ñ‚Ð¾Ð²
+[ 11%] Built target create_results_dir
+[ 22%] Building CXX object CMakeFiles/interactive_book.dir/src/content_source.cpp.obj
+[ 33%] Linking CXX executable interactive_book.exe
+ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð°Ð¿ÐºÐ¸ templates Ð² Ð´Ð¸Ñ€ÐµÐºÑ‚Ð¾Ñ€Ð¸ÑŽ Ñ Ð¸ÑÐ¿Ð¾Ð»Ð½ÑÐµÐ¼Ñ‹Ð¼ Ñ„Ð°Ð¹Ð»Ð¾Ð¼
+ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð°Ð¿ÐºÐ¸ stories_utf8 Ð² Ð´Ð¸Ñ€ÐµÐºÑ‚Ð¾Ñ€Ð¸ÑŽ Ñ Ð¸ÑÐ¿Ð¾Ð»Ð½ÑÐµÐ¼Ñ‹Ð¼ Ñ„Ð°Ð¹Ð»Ð¾Ð¼
+ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð°Ð¿ÐºÐ¸ templates (ÐµÑÐ»Ð¸ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ð»Ð°ÑÑŒ)
+ÐšÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ðµ Ð¿Ð°Ð¿ÐºÐ¸ stories_utf8 (ÐµÑÐ»Ð¸ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ð»Ð°ÑÑŒ)
+[100%] Built target interactive_book

@@ -1,0 +1,33 @@
+
+void SyntaxError::print(bool detailed) const {
+    std::ostringstream buffer;
+    
+    if (isWarning()) {
+        buffer << "\n[!] ПРЕДУПРЕЖДЕНИЕ: " << message << "\n";
+        buffer << "    Файл: " << file << ", строка: " << line;
+        if (column > 0) {  // <- ПОКАЗЫВАТЬ ТОЛЬКО ЕСЛИ ЕСТЬ
+            buffer << ", позиция: " << column;
+        }
+        buffer << "\n";
+        if (!context.empty() && detailed) {
+            buffer << "    Контекст: " << context << "\n";
+        }
+        writeWrapped(buffer.str());
+    } else {
+        buffer << "\n";
+        buffer << "========================================\n";
+        buffer << "[X] ОШИБКА: " << getTypeString() << "\n";
+        buffer << "    Файл: " << file << "\n";
+        buffer << "    Строка: " << line;
+        if (column > 0) {  // <- ПОКАЗЫВАТЬ ТОЛЬКО ЕСЛИ ЕСТЬ
+            buffer << ", позиция: " << column;
+        }
+        buffer << "\n";
+        if (!context.empty() && detailed) {
+            buffer << "    Контекст: " << context << "\n";
+        }
+        buffer << "    " << message << "\n";
+        buffer << "========================================\n";
+        writeToConsole(buffer.str());
+    }
+}
